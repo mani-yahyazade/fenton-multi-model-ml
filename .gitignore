@@ -1,0 +1,10 @@
+cache/
+
+.ipynb_checkpoints/
+
+__pycache__/
+*.pyc
+
+*.html
+
+.DS_Store
